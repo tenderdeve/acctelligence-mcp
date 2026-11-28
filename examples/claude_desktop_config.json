@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "acctelligence": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote@0.17.1", "http://localhost:3000/mcp"]
+    }
+  }
+}

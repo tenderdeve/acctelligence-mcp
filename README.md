@@ -13,6 +13,7 @@ OAuth 2.1 + PKCE, and the data lives in PostgreSQL.
 
 ## Docs and demo
 
+- **Getting started (step by step):** [`docs/getting-started.md`](docs/getting-started.md)
 - **Architecture diagram:** [`docs/architecture.png`](docs/architecture.png)
 - **User flow diagram:** [`docs/user-flow.png`](docs/user-flow.png)
 - **API reference** (tool schemas, errors, endpoints, scopes and limits): [`docs/api.md`](docs/api.md)
